@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Muzica</title>
+	<link rel="icon" href="image/logo.png">
+	<script src="js/script.js" defer></script>
+	<style type="text/css">
+		 body {
+		 	text-align: center;
+		 	background-color: #caf0f8;
+		 	background-size: 50px
+		 }
+		 header{
+	     	background-color: #caf0f8;
+      		padding: 10px;
+    		text-align: center;
+     		color: white;
+		}
+		 fieldset{
+		 	background-color: #caf0f8; 
+		 	width: 500px; 
+		 	display: block;
+		    margin: auto;  
+		 	border-radius: 50px;
+		 	float: center;
+		 }
+		 legend{
+		 	text-align: center;
+		 	color: burlywood;
+		 	font-family: Georgia;
+		 	font-weight: bold;
+		 	font-size: 25px;
+		 }
+		 button{
+		 	width: 90px;
+		 	height:50px;
+		 	border-radius: 50px;
+		 	font-family: Georgia;
+		 	display: block;
+		    margin: auto; 
+
+		 }
+		 p{
+		 	text-align: center;
+		 }
+		</style>
+</head>
+<body>
+	<header>
+		<img src="image/logo.png" alt="Muzica" width="15%">
+	</header>
+	
+	<form>
+		<fieldset>
+		<label for="username">Username</label>
+		<input type="text" name="username" id="username" placeholder="username/email" required autofocus style="border-radius: 8px;"> <br/>
+		<label for="psswrd">Password</label>
+		<input type="password" name="psswrd" id="psswrd" placeholder="password" required style="border-radius: 8px;"> <br/>
+		<label for="login"></label>
+		<button type="button" onclick="login()">LogIn</button>
+		</fieldset>
+	</form>
+	<script type="text/javascript">
+let username = "jaypablo@music.com";
+let password = "12345678";
+
+function login() {
+    let enteredUsername = document.getElementById("username").value;
+    let enteredPassword = document.getElementById("psswrd").value;
+
+    if (enteredUsername === username && enteredPassword === password) {
+        
+        window.location.href = "Library.html";
+        window.history.replaceState({}, document.title, "Library.html");
+    } else {
+        alert("Invalid username or password. Please try again.");
+    }
+}
+	</script>
+
+</body>
+</html>

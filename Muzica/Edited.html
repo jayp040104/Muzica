@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Library</title>
+	<link rel="icon" href="image/logo.png">
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="css/try.css">
+	<script src="js/script.js" defer></script>
+</head>
+<body>
+	<div class="container">
+
+		<div class="navbar">
+			
+			<button type="button"><a href="Library.html">Library</a></button>
+			<button type="button" id="logoutButton" onclick="logout()" style="float: right; background-color: #90e0ef; font-size: 16px; text-align: center; "><a href="Muzica.html">Log Out</a></button>
+			
+		</div>
+
+		<div class="box-container">
+			<div class="box" data-src="media/Heaven_Knows.mp3">
+				<div class="image" onclick="printTitle('Heaven Knows')">
+					<div class="play">
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/Heaven_Knows.jpg">
+				</div>
+				<div class="content">
+					<h3>Heaven Knows</h3><br>
+					<p> by Orange and Lemons</p>
+				</div>
+			</div>
+
+			<div class="box" data-src="media/Unwell.mp3">
+				<div class="image" onclick="printTitle('Unwell')">
+					<div class="play">
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/Unwell.jpg" onClick="document.getElementById('audio_play').play(); return false;">
+				</div>
+				<div class="content">
+					<h3>Unwell</h3>
+					<p><br> by Matchbox Twenty</p>
+				</div>
+			</div>
+
+			<div class="box" data-src="media/CLTY.mp3">
+				<div class="image" onclick="printTitle('Close To You')">
+					<div class="play">
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/CLTY.jpg">
+				</div>
+				<div class="content">
+					<h3>Close To You</h3>
+					<p><br> by Carpenters</p>
+				</div>
+			</div>
+
+			<div class="box" data-src="media/TOTW.mp3">
+				<div class="image" onclick="printTitle('Top of The World')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/TOTW.jpg" >
+				</div>
+				<div class="content">
+					<h3>Top of The World</h3>
+					<p><br> by Carpenters</p>
+				</div>
+			</div>
+
+			<div class="box" data-src="media/BOR.mp3">
+				<div class="image" onclick="printTitle('Bed of Roses')">
+					<div class="play">
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/BOR.jpg" >
+				</div>
+				<div class="content">
+					<h3>Bed of Roses</h3>
+					<p><br> by Bon Jovi</p>
+				</div>
+			</div>
+
+			<div class="box" data-src="media/LongLive.mp3">
+				<div class="image" onclick="printTitle('Long Live')">
+					<div class="play">
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/LongLive.jpg">
+				</div>
+				<div class="content">
+					<h3>Long Live</h3>
+					<p><br> by Taylor Swift</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Lihim.mp3">
+				<div class="image" onclick="printTitle('Lihim')">
+					<div class="play">
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/lihim.jpg">
+				</div>
+				<div class="content">
+					<h3>Lihim</h3>
+					<p><br> by Arthur Miguel</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Higa.mp3">
+				<div class="image" onclick="printTitle('Higa')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/higa.jpg" >
+				</div>
+				<div class="content">
+					<h3>Higa</h3>
+					<p><br> by Arthur Nery</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Musika.mp3">
+				<div class="image" onclick="printTitle('Musika')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/musika.jpg" >
+				</div>
+				<div class="content">
+					<h3>Musika</h3>
+					<p><br>by Dionela</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/FMTTM.mp3">
+				<div class="image" onclick="printTitle('Fly Me To The Moon')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/FMTTM.jpg" >
+				</div>
+				<div class="content">
+					<h3>Fly Me To The Moon</h3>
+					<p><br>by Frank Sinatra</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Kisame.mp3">
+				<div class="image" onclick="printTitle('Kisame')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/Kisame.jpg">
+				</div>
+				<div class="content">
+					<h3>Kisame</h3>
+					<p><br>by Rhodessa</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/PSA.mp3">
+				<div class="image" onclick="printTitle('Para sa Akin')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/PSA.jpg">
+				</div>
+				<div class="content">
+					<h3>Para sa Akin</h3>
+					<p><br>by Jason Dhakal</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Kundiman.mp3">
+				<div class="image" onclick="printTitle('Kundiman')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/Kundiman.jpg" >
+				</div>
+				<div class="content">
+					<h3>Kundiman</h3>
+					<p><br>by Silent Sanctuary</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/YBSH.mp3">
+				<div class="image" onclick="printTitle('You be safe here')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/YBSH.jpg" >
+				</div>
+				<div class="content">
+					<h3>You'll Be Safe Here</h3>
+					<p><br>by Moira Dela Torre</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Umaasa.mp3">
+				<div class="image" onclick="printTitle('Umaasa')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/umaasa.jpg" >
+				</div>
+				<div class="content">
+					<h3>Umaasa</h3>
+					<p><br>by Calein</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Lover.mp3">
+				<div class="image" onclick="printTitle('Lover')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/Lover.jpg" >
+				</div>
+				<div class="content">
+					<h3>Lover</h3>
+					<p><br> by Taylor Swift</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Love.mp3">
+				<div class="image" onclick="printTitle('Love')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/Love.jpg" >
+				</div>
+				<div class="content">
+					<h3>Love</h3>
+					<p><br> by Keisha Cole</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/WIWYM.mp3">
+				<div class="image" onclick="printTitle('When I Was Your Man')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/WIWYM.jpg" >
+				</div>
+				<div class="content">
+					<h3>When I Was Your Man</h3>
+					<p><br>by Bruno Mars</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/Swim.mp3">
+				<div class="image" onclick="printTitle('Swim')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/Swim.jpg" >
+				</div>
+				<div class="content">
+					<h3>Swim</h3>
+					<p><br>by Chase Atlantic</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/UTI.mp3">
+				<div class="image" onclick="printTitle('Under The Influence')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/UTI.jpg" >
+				</div>
+				<div class="content">
+					<h3>Under the Influence</h3>
+					<p><br>by Chris Brown</p>
+				</div>
+			</div>
+			<div class="box" data-src="media/SS.mp3">
+				<div class="image" onclick="printTitle('So Sick')">
+					<div class="play" >
+						<i class="fas fa-play"></i>
+					</div>
+					<img src="image/SS.jpg">
+				</div>
+				<div class="content">
+					<h3>So Sick</h3>
+					<p><br>by Ne Yo</p>
+				</div>
+			</div>
+
+		</div>
+		
+	</div>
+
+	<div class="music-player">
+		<div id="close-player" hidden></div>
+		<div class="player-controls">
+
+			<div id="currentSongTitle" class="music-title"></div>
+	
+			<button id="prevButton" onclick="playPreview()" style="float:  left; font-size: 30px; text-align: center; background-color: #fff;">
+				<i class="fas fa-backward"></i>
+			</button>
+			<button id="nextButton" onclick="playNext()" style="float: right; font-size: 30px; text-align: center; background-color: #fff;">
+				<i class="fas fa-forward"></i>
+			</button>
+	
+			<audio id="audioPlayer" src="" controls onplay="updateTitle()"></audio>
+		</div>
+	</div>
+	
+</div>
+</body>
+</html>
